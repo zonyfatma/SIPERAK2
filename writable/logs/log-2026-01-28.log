@@ -1,0 +1,40 @@
+CRITICAL - 2026-01-28 01:53:10 --> Error: Class "App\Models\SiswaModel" not found
+[Method: POST, Route: login]
+in APPPATH\Controllers\Auth.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth->proses()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(21): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\SIPERAK\\public\\index.php')
+CRITICAL - 2026-01-28 01:55:29 --> Error: Class "App\Models\SiswaModel" not found
+[Method: POST, Route: login]
+in APPPATH\Controllers\Auth.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth->proses()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(21): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\SIPERAK\\public\\index.php')
+CRITICAL - 2026-01-28 01:58:05 --> Error: Class "App\Models\SiswaModel" not found
+[Method: POST, Route: login]
+in APPPATH\Controllers\Auth.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth->proses()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(21): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\SIPERAK\\public\\index.php')
+CRITICAL - 2026-01-28 04:35:58 --> Error: Class "App\Models\SiswaModel" not found
+[Method: POST, Route: login]
+in APPPATH\Controllers\Auth.php on line 44.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth->proses()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(21): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\SIPERAK\\public\\index.php')

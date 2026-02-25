@@ -1,0 +1,10 @@
+CRITICAL - 2026-01-23 04:05:29 --> ErrorException: require(C:\xampp\htdocs\SIPERAK\system\Config/Routes.php): Failed to open stream: No such file or directory
+[Method: CLI, Route: serve]
+in APPPATH\Config\Routes.php on line 10.
+ 1 APPPATH\Config\Routes.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(C:\\xampp\\htdocs\\SIPERAK\\system\\Config/Routes.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\SIPERAK\\app\\Config\\Routes.php', 10)
+ 2 APPPATH\Config\Routes.php(10): require()
+ 3 SYSTEMPATH\Router\RouteCollection.php(339): require('C:\\xampp\\htdocs\\SIPERAK\\app\\Config\\Routes.php')
+ 4 SYSTEMPATH\CLI\Console.php(41): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 5 SYSTEMPATH\Boot.php(388): CodeIgniter\CLI\Console->run()
+ 6 SYSTEMPATH\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 7 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
